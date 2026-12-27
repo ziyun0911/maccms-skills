@@ -8,7 +8,7 @@
 | --- | --- | --- |
 | `index.php` | 前台 | 分页面（会员/试看/付费等） |
 | `admin.php` | 后台 | 每个请求过 `app/admin/controller/Base.php` |
-| `api.php` | 开放接口 + 采集 + 定时 | 分接口，见接口对接技能 |
+| `api.php` | 开放接口 + 采集 + 定时 | 分接口，见接口对接与采集方向 |
 | `install.php` | 安装器 | 已安装则直接 exit（锁 `app/data/install/install.lock`）；仅 step5 需 `__token__` |
 | `img.php` | 图片代理（不引导框架） | 自带 SSRF 守卫（§6.3） |
 | `router.php` | 仅 `php -S` 的 router 脚本，生产不用 | 拦截名单见 §7 |

@@ -75,7 +75,7 @@
 | file | 干什么 | 关键参数与副作用 |
 | --- | --- | --- |
 | `collect` | 按 `mid` 1/2/8/9/11/12 分派 vod/art/actor/role/website/manga | `cjurl`、`cjflag(=md5(cjurl))`、`ac`（`list/cjday/cjall/cjsel`）、`page`、`h` 或 `rday`；API 入口下单进程递归抓完全部翻页；完成后**清空全站缓存** |
-| `make` | 静态生成（首页/地图/RSS/分类/详情/各模块） | `ac=index/map/rss/type/info/label/topic_*/actor_*/role_*/plot_*`，`ac2=wap/day/nomake`；详见模板技能 URL/静态化参考 |
+| `make` | 静态生成（首页/地图/RSS/分类/详情/各模块） | `ac=index/map/rss/type/info/label/topic_*/actor_*/role_*/plot_*`，`ac2=wap/day/nomake`；详见前台模板与标签方向 URL/静态化参考 |
 | `cj` | 自定义规则采集 | `id=<cj_node 节点号>`；URL 列表阶段只取第 1 页，内容阶段取倒数第二页 20 条 |
 | `urlsend` | 推送提交（百度等） | `mid/limit(默50)/page(默1)/ac2=today/ids/range/ac`；`ac` 反射到 `extend/urlsend/<Ucfirst>.php`；API 入口自递归翻页 |
 | `extsync` | 外部资源同步 | `provider=`（留空跑全部到期）；每次取 `ai_search.external_sources.sync_limit` 条（夹 20..1200）；写 `ext_provider/ext_sync_job/ext_sync_log/ext_source_item/ext_search_cache` |

@@ -64,7 +64,7 @@
 
 ### 3.3 Web 服务器规则
 
-`说明文档/伪静态规则/` 下四套现成配置，都是「请求的不是真实文件/目录就转进入口」：Apache `.htaccess`、nginx `maccms.conf`、IIS7+ `web.config`、IIS6 `httpd.ini`。规则文件同时带内部目录/后缀访问控制（口径见 `maccms-ops-security` 技能）。
+`说明文档/伪静态规则/` 下四套现成配置，都是「请求的不是真实文件/目录就转进入口」：Apache `.htaccess`、nginx `maccms.conf`、IIS7+ `web.config`、IIS6 `httpd.ini`。规则文件同时带内部目录/后缀访问控制（口径见 `运维与安全自检`方向）。
 
 - 示例文件没有压缩与静态资源过期两段——这两段只在根 `.htaccess` 里；换 nginx/IIS 时 gzip 与 expires 要自己写。
 - 静态后缀若改成 `shtml`，规则文件里写死的 `.html` 也要一起替换。

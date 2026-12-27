@@ -23,7 +23,7 @@
 | `voddowner.php` | 下载方式管理 | 按 `downer` 键 |
 | `mctheme.php` | 模板管理 | `theme` 主题位、`icon_l/icon_b` 等 38 条默认槽位 |
 | `domain.php` | 站群管理 | `domain[]` 站点覆盖条目 |
-| `addons.php` | 插件系统派生 | `autoload` `hooks` `route`（见插件技能） |
+| `addons.php` | 插件系统派生 | `autoload` `hooks` `route`（见插件与扩展驱动方向） |
 
 ## 3. 两种读取口径（容易踩）
 
@@ -58,17 +58,17 @@
 | 想改什么 | 分区 / 文件 | 备注 |
 | --- | --- | --- |
 | 站点标题、Logo、ICP、关闭提示、移动端开关、模板目录 | `site` | `site.install_dir` 决定子目录前缀 |
-| 页面浏览模式（动态/静态）、404 页、单页缓存 | `view` | 静态化见模板技能 |
+| 页面浏览模式（动态/静态）、404 页、单页缓存 | `view` | 静态化见前台模板与标签方向 |
 | 调试开关、JWT、模板 PHP 块、哈希闸门、内容模型、搜索后端 | `app` | `app.cache_core` 是缓存总闸 |
 | 列表/整页/接口缓存时长、缓存键前缀 | `cache` | 改 `cache_flag` 可一次性让旧缓存失效 |
-| 后台 IP 白名单、会话/口令、敏感词、拦截名单 | `security` | 见运维安全技能 |
+| 后台 IP 白名单、会话/口令、敏感词、拦截名单 | `security` | 见运维与安全自检方向 |
 | 播放器参数、播放器列表、编辑器、水印 | `player` / `playerconfig` / `editor` / `watermark` | `playerconfig` 同时生成 `static/js/playerconfig.js` |
 | 权限、试看、付费、评论留言、互动 | `popedom` / `popedom_pay` / `comment` / `gbook` / `interaction` | |
-| 邮件、短信、支付、上传、推送、监控 | `email` / `sms` / `pay` / `upload` / `push` / `monitor` | 驱动选择见插件技能 |
+| 邮件、短信、支付、上传、推送、监控 | `email` / `sms` / `pay` / `upload` / `push` / `monitor` | 驱动选择见插件与扩展驱动方向 |
 | 多语言（界面/内容） | `app.lang` / `content_lang` | 见后台运营参考文档 §4 |
-| 采集来源、API 开关、外链过滤 | `provider` / `anti_scrape_*` / `referer` | 见接口对接技能 |
+| 采集来源、API 开关、外链过滤 | `provider` / `anti_scrape_*` / `referer` | 见接口对接与采集方向 |
 | 反爬（页面/接口两套）、风控封禁、记录 | `anti_scrape_index` / `anti_scrape_api` / `redlimit` / `record` | |
-| 定时任务 | `timming.php` | 见运维技能 |
+| 定时任务 | `timming.php` | 见运维与安全自检方向 |
 
 ## 6. 生效口径
 
