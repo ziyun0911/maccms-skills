@@ -1,10 +1,10 @@
 # MacCMS Skills
 
-为 [maccms12](https://github.com/ziyun0911/maccms12)（ThinkPHP 8 / PHP ≥ 8.0.2）影视内容管理系统打造的 AI Agent Skills 合集。Skills 是打包好的指令与参考文档，用于扩展 AI 编程助手在本仓库上的开发、对接、配置与运维能力。
+面向 [maccms12](https://github.com/ziyun0911/maccms12)（ThinkPHP 8 / PHP ≥ 8.0.2）影视内容管理系统的 AI Agent Skills 合集，把插件、模板、接口、配置、运维安全等方面的开发与排查经验整理成可直接调用的指令和参考文档。
 
-Skills 遵循 [Agent Skills](https://agentskills.io/) 格式，每个技能一个目录，含 `SKILL.md`（执行指令）与 `references/`（协议、清单、速查手册）。
+格式遵循 [Agent Skills](https://agentskills.io/) 约定：每个技能一个目录，`SKILL.md` 是执行指令，`references/` 是协议、清单和速查手册。
 
-> 本合集陈述的是 maccms12 **当前代码树可核对的现状**；文中路径均相对站点根目录（docroot）。完整依据见 [maccms12 仓库](https://github.com/ziyun0911/maccms12) 的 `说明文档/` 手册，技能里只做提炼与跳转，冲突时以代码与手册为准。
+> 文中描述的是 maccms12 **当前代码树可核对的现状**，路径均相对站点根目录（docroot）。完整依据见 [maccms12 仓库](https://github.com/ziyun0911/maccms12) 的 `说明文档/` 手册；本合集只做提炼和跳转，有冲突以代码与手册为准。
 
 ## 运行环境基线
 
@@ -19,11 +19,11 @@ Skills 遵循 [Agent Skills](https://agentskills.io/) 格式，每个技能一�
 ## 可用 Skills
 
 ### maccms-addon-dev
-开发站点插件（`addons/`）与扩展驱动（`app/common/extend/`）。由 AI 完成包结构设计、主类生命周期、钩子实现、控制器鉴权与配置页 schema。
+站点插件（`addons/`）与扩展驱动（`app/common/extend/`）的开发，覆盖包结构、主类生命周期、钩子实现、控制器鉴权和配置页 schema。
 
 适用场景：
 - 给站点加一块完整功能（登录背景、AI 内容、社交模块等）
-- 新增上传 / 短信 / 支付 / 推送 / 短信 /  UrlSend 等服务商驱动
+- 新增上传、短信、支付、推送、UrlSend 等服务商驱动
 - 排查「插件不生效 / 钩子没跑 / 插件页 404」
 
 涵盖能力：
@@ -32,7 +32,7 @@ Skills 遵循 [Agent Skills](https://agentskills.io/) 格式，每个技能一�
 - 七类驱动的契约与新增步骤；播放器 / 服务器 / 下载器注册表机制
 
 ### maccms-template-dev
-开发前台模板与模板标签。AI 完成目录结构、`{maccms:xxx}` 标签编写、URL 生成、静态化与缺页兜底。
+前台模板与模板标签开发，覆盖目录结构、`{maccms:xxx}` 标签编写、URL 生成、静态化和缺页兜底。
 
 适用场景：
 - 新建或改版前台模板、楼层片段、组件
@@ -45,7 +45,7 @@ Skills 遵循 [Agent Skills](https://agentskills.io/) 格式，每个技能一�
 - `mac_url()` URL 出口、路由与伪静态、`Make` 静态生成与增量模式
 
 ### maccms-api-integration
-对接开放接口、对外供数、站外入库与主动采集。AI 完成鉴权核对、字段映射、供出口与入库门禁校验。
+开放接口对接、对外供数、站外入库与主动采集，覆盖鉴权核对、字段映射、供出口和入库门禁校验。
 
 适用场景：
 - 第三方客户端 / 站点对接 `api.php` 读取接口
@@ -58,7 +58,7 @@ Skills 遵循 [Agent Skills](https://agentskills.io/) 格式，每个技能一�
 - provide 参数清单、receive 必填字段与三道门禁、`cjflag = md5(cjurl)` 约定
 
 ### maccms-site-config
-站点配置与后台运营。AI 协助定位配置键、判断生效层级、核对后台菜单与破坏性操作。
+站点配置与后台运营，覆盖配置键定位、生效层级判断、后台菜单核对和破坏性操作识别。
 
 适用场景：
 - 改某个站点开关、找不到对应后台入口、改了不生效
@@ -71,7 +71,7 @@ Skills 遵循 [Agent Skills](https://agentskills.io/) 格式，每个技能一�
 - 四层多语言机制与加一门语言的步骤
 
 ### maccms-ops-security
-定时任务、缓存、日志监控与安全部署自检。AI 协助排查计划任务不跑、缓存不失效、暴露面与权限风险。
+定时任务、缓存、日志监控与安全部署自检，覆盖计划任务排查、缓存失效定位、暴露面和权限风险梳理。
 
 适用场景：
 - 配置 crontab、排查计划任务截断 / 不执行 / 无并发锁
@@ -87,7 +87,7 @@ Skills 遵循 [Agent Skills](https://agentskills.io/) 格式，每个技能一�
 
 每个 Skill 包含：
 
-- `SKILL.md` — AI Agent 的执行指令（前置元数据、行为准则、工作流程、骨架与速查）
+- `SKILL.md` — 执行指令（前置元数据、行为准则、工作流程、骨架与速查）
 - `references/` — 参考文档（协议细节、清单、对照手册）
 
 ```
@@ -126,7 +126,7 @@ Skills 遵循 [Agent Skills](https://agentskills.io/) 格式，每个技能一�
 
 ## 使用
 
-技能放在本仓库 `skills/` 目录下，供具备本地 Skill 加载能力的 AI 助手读取。当任务命中上述场景时，先读对应 `SKILL.md`，再按需打开 `references/` 与 maccms12 仓库 `说明文档/` 中的原始手册核对。
+技能放在本仓库 `skills/` 目录下，供具备本地 Skill 加载能力的 AI 助手读取。任务命中上述场景时，先读对应 `SKILL.md`，再按需打开 `references/`，并对照 maccms12 仓库 `说明文档/` 里的原始手册核实。
 
 示例提示词：
 
